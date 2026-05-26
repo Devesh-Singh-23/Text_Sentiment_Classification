@@ -1,0 +1,54 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ── Virtual Environment ──────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Model Checkpoints (too large for GitHub) ─────────────────
+outputs/best_roberta.pt
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# ── Dataset (keep in data/ locally, but don't push raw CSV) ──
+data/*.csv
+
+# ── IDE & Editor ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ── OS Files ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ── Jupyter Notebooks ────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Logs & Temp ──────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+
+# ── HuggingFace Cache ────────────────────────────────────────
+.cache/
