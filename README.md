@@ -2,6 +2,24 @@
 
 ---
 
+## Research Paper
+
+**Paper Title:** Enhancing Text Sentiment Classification Through RoBERTa-Based NLP Models *[Paper Title — to be confirmed if official camera-ready title differs]*
+
+**Conference:** NLPIR 2026
+
+**Status:** Accepted
+
+**Authors:**
+
+* **Anurag Singh — First Author**
+* **Devesh Singh — Second Author**
+
+This repository contains the official implementation/code associated with the research paper.
+
+
+---
+
 ## Abstract
 
 This study presents a fine-tuned RoBERTa-based deep learning approach for multi-class sentiment classification of social media text. Leveraging the pre-trained `cardiffnlp/twitter-roberta-base-sentiment` model, we develop an end-to-end natural language processing (NLP) pipeline that classifies user-generated YouTube comments into three sentiment categories: **negative**, **neutral**, and **positive**. The proposed system incorporates a domain-specific text preprocessing pipeline, balanced class weighting to handle label imbalance, label smoothing regularization, and a linear learning rate schedule with warmup. Experimental results on a dataset of 18,170 YouTube comments demonstrate that the fine-tuned model achieves an overall accuracy of **90%**, a weighted F1-score of **0.90**, and a macro F1-score of **0.88**, validating the effectiveness of transfer learning with transformer-based architectures for social media sentiment analysis.
