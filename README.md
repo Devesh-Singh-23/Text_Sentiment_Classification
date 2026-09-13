@@ -4,7 +4,7 @@
 
 ## Research Paper
 
-**Paper Title:** RoBERTa-Driven Transformer Framework for Context-Aware Sentiment Clas
+**Paper Title:** RoBERTa-Driven Transformer Framework for Context-Aware Sentiment Classification of Social Media Text
 
 **Conference:** NLPIR 2026
 
